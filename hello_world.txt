@@ -1,0 +1,2 @@
+Hello, this is my first use of git and I am excited to move on! 
+The date is currently 12/10/2026
